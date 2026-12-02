@@ -4,8 +4,8 @@ go 1.26.7
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748
-	github.com/0magnet/desk v0.0.3-0.20261130171122-1f1273fd61f2
-	github.com/0magnet/desk/panes v0.0.1-0.20261130171122-1f1273fd61f2
+	github.com/0magnet/desk v0.0.3-0.20261202000910-0cecb0a15c97
+	github.com/0magnet/desk/panes v0.0.1-0.20261202000556-9373a1d15584
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261014235132-1143d38a91d3
@@ -16,7 +16,7 @@ require (
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
 	github.com/guptarohit/asciigraph v0.10.0
-	github.com/jedib0t/go-pretty/v6 v6.9.3
+	github.com/jedib0t/go-pretty/v6 v6.9.4
 	github.com/pterm/pterm v0.12.84
 	github.com/rivo/tview v0.42.0
 	github.com/spf13/cobra v1.10.2
