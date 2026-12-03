@@ -4,15 +4,15 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261202000910-0cecb0a15c97
-	github.com/0magnet/desk/panes v0.0.1-0.20261202211005-06b6a62c963f
+	github.com/0magnet/desk v0.0.3-0.20261203052418-4eeafd08f6f0
+	github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261014235132-1143d38a91d3
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261202205825-8dba2fb13e91
+	github.com/0magnet/termanim v0.0.1-0.20261202220219-8ff7a5b6e5c0
 	github.com/0magnet/toilet-go v0.0.0-20261125222212-f5c49483fe35
-	github.com/0magnet/websh v0.0.1-0.20261202210137-407db2a23c45
+	github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952
 	github.com/0magnet/xterm-go v0.0.1-0.20261123110635-ef9c274ca8f7
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
@@ -34,7 +34,7 @@ require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
 	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261125222217-cb06518f5b4d // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261202205821-e268184cfc65 // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
