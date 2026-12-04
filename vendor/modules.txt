@@ -18,18 +18,18 @@ charm.land/lipgloss/v2/table
 github.com/0magnet/afero
 github.com/0magnet/afero/internal/common
 github.com/0magnet/afero/mem
-# github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b
+# github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308
 ## explicit; go 1.24
 github.com/0magnet/bottle/proc
 # github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261203052418-4eeafd08f6f0
+# github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
-# github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c
+# github.com/0magnet/desk/panes v0.0.1-0.20261204024412-0ab1f6e72050
 ## explicit; go 1.27.0
 github.com/0magnet/desk/panes/files
 github.com/0magnet/desk/panes/hostauth
@@ -50,14 +50,14 @@ github.com/0magnet/img2txt-go/shape
 # github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 ## explicit; go 1.25.0
 github.com/0magnet/lolcat-go/lol
-# github.com/0magnet/proxima5 v0.0.0-20261014235132-1143d38a91d3
+# github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 ## explicit; go 1.26.0
 github.com/0magnet/proxima5
 github.com/0magnet/proxima5/internal/views
 # github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
 ## explicit; go 1.25.0
 github.com/0magnet/proxima5/v2
-# github.com/0magnet/termanim v0.0.1-0.20261202220219-8ff7a5b6e5c0
+# github.com/0magnet/termanim v0.0.1-0.20261204024842-ce281e7e5543
 ## explicit; go 1.26.0
 github.com/0magnet/termanim/aquarium
 github.com/0magnet/termanim/atom
@@ -102,7 +102,7 @@ github.com/0magnet/toilet-go/canvas
 github.com/0magnet/toilet-go/figlet
 github.com/0magnet/toilet-go/fonts
 github.com/0magnet/toilet-go/toilet
-# github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952
+# github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
@@ -112,7 +112,7 @@ github.com/0magnet/websh/widget
 # github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
-# github.com/0magnet/xterm-go v0.0.1-0.20261123110635-ef9c274ca8f7
+# github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28
 ## explicit; go 1.24
 github.com/0magnet/xterm-go
 github.com/0magnet/xterm-go/vt
@@ -142,7 +142,7 @@ github.com/charmbracelet/colorprofile
 # github.com/charmbracelet/lipgloss v1.1.1
 ## explicit; go 1.18
 github.com/charmbracelet/lipgloss
-# github.com/charmbracelet/ultraviolet v0.0.0-20261125122737-8ed499892fb4
+# github.com/charmbracelet/ultraviolet v0.0.0-20261203123114-9eea7fdaf975
 ## explicit; go 1.26.0
 github.com/charmbracelet/ultraviolet
 # github.com/charmbracelet/x/ansi v0.12.0

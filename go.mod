@@ -4,16 +4,16 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261203052418-4eeafd08f6f0
-	github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c
+	github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050
+	github.com/0magnet/desk/panes v0.0.1-0.20261204024412-0ab1f6e72050
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
-	github.com/0magnet/proxima5 v0.0.0-20261014235132-1143d38a91d3
+	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261202220219-8ff7a5b6e5c0
+	github.com/0magnet/termanim v0.0.1-0.20261204024842-ce281e7e5543
 	github.com/0magnet/toilet-go v0.0.0-20261125222212-f5c49483fe35
-	github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952
-	github.com/0magnet/xterm-go v0.0.1-0.20261123110635-ef9c274ca8f7
+	github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a
+	github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
 	github.com/gdamore/tcell/v3 v3.6.0
@@ -32,14 +32,14 @@ require (
 	atomicgo.dev/schedule v0.1.0 // indirect
 	charm.land/lipgloss/v2 v2.1.1 // indirect
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
-	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b // indirect
+	github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308 // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261125222217-cb06518f5b4d // indirect
 	github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
-	github.com/charmbracelet/ultraviolet v0.0.0-20261125122737-8ed499892fb4 // indirect
+	github.com/charmbracelet/ultraviolet v0.0.0-20261203123114-9eea7fdaf975 // indirect
 	github.com/charmbracelet/x/ansi v0.12.0 // indirect
 	github.com/charmbracelet/x/cellbuf v0.0.15 // indirect
 	github.com/charmbracelet/x/exp/slice v0.1.0 // indirect
