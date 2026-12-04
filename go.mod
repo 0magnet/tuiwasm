@@ -4,15 +4,15 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050
-	github.com/0magnet/desk/panes v0.0.1-0.20261204024412-0ab1f6e72050
+	github.com/0magnet/desk v0.0.3-0.20261204061528-2e6c9992f936
+	github.com/0magnet/desk/panes v0.0.1-0.20261204061106-6d00b9ece7c8
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261204024842-ce281e7e5543
+	github.com/0magnet/termanim v0.0.1-0.20261204061803-45abaedb0333
 	github.com/0magnet/toilet-go v0.0.0-20261125222212-f5c49483fe35
-	github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a
+	github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4
 	github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
