@@ -4,16 +4,16 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261204061528-2e6c9992f936
-	github.com/0magnet/desk/panes v0.0.1-0.20261204061106-6d00b9ece7c8
+	github.com/0magnet/desk v0.0.3-0.20261205143724-55064eac5920
+	github.com/0magnet/desk/panes v0.0.1-0.20261205143724-55064eac5920
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261204061803-45abaedb0333
+	github.com/0magnet/termanim v0.0.1-0.20261205144212-e9d301a9e2d3
 	github.com/0magnet/toilet-go v0.0.0-20261125222212-f5c49483fe35
-	github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4
-	github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28
+	github.com/0magnet/websh v0.0.1-0.20261205143449-6b89c1747989
+	github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
 	github.com/gdamore/tcell/v3 v3.6.0
@@ -32,14 +32,14 @@ require (
 	atomicgo.dev/schedule v0.1.0 // indirect
 	charm.land/lipgloss/v2 v2.1.1 // indirect
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
-	github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308 // indirect
+	github.com/0magnet/bottle v0.0.1-0.20261204170620-754a3da38e36 // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261125222217-cb06518f5b4d // indirect
 	github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
-	github.com/charmbracelet/ultraviolet v0.0.0-20261203123114-9eea7fdaf975 // indirect
+	github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94 // indirect
 	github.com/charmbracelet/x/ansi v0.12.0 // indirect
 	github.com/charmbracelet/x/cellbuf v0.0.15 // indirect
 	github.com/charmbracelet/x/exp/slice v0.1.0 // indirect
