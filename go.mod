@@ -4,21 +4,21 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261206143642-1e382c8ec70f
-	github.com/0magnet/desk/panes v0.0.1-0.20261206143642-1e382c8ec70f
+	github.com/0magnet/desk v0.0.3-0.20261207172614-d9dd50c361d3
+	github.com/0magnet/desk/panes v0.0.1-0.20261207172112-ea6b14daf68b
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261206144048-cb5661990635
+	github.com/0magnet/termanim v0.0.1-0.20261207172714-b87b18085a11
 	github.com/0magnet/toilet-go v0.0.0-20261125222212-f5c49483fe35
-	github.com/0magnet/websh v0.0.1-0.20261205144234-3673f69c6ff5
+	github.com/0magnet/websh v0.0.1-0.20261207171757-eb7d5bfc16e2
 	github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
 	github.com/gdamore/tcell/v3 v3.6.0
 	github.com/guptarohit/asciigraph v0.10.0
-	github.com/jedib0t/go-pretty/v6 v6.9.4
+	github.com/jedib0t/go-pretty/v6 v6.9.5
 	github.com/pterm/pterm v0.12.84
 	github.com/rivo/tview v0.42.0
 	github.com/spf13/cobra v1.10.2
