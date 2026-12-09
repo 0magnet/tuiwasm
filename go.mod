@@ -3,16 +3,16 @@ module github.com/0magnet/tuiwasm
 go 1.27.0
 
 require (
-	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261208170436-e800dbc2e6b9
-	github.com/0magnet/desk/panes v0.0.1-0.20261208165930-ca13d35b795d
+	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
+	github.com/0magnet/desk v0.0.3-0.20261209192150-55a63b741eb7
+	github.com/0magnet/desk/panes v0.0.1-0.20261209191716-6028ce50f79b
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261208170516-83dcbf27caf4
-	github.com/0magnet/toilet-go v0.0.0-20261125222212-f5c49483fe35
-	github.com/0magnet/websh v0.0.1-0.20261207172349-7e5bf4611c5a
+	github.com/0magnet/termanim v0.0.1-0.20261209190805-166310c90ad3
+	github.com/0magnet/toilet-go v0.0.0-20261209190811-48c169291d6a
+	github.com/0magnet/websh v0.0.1-0.20261209191220-9558fdb86a16
 	github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
@@ -22,7 +22,7 @@ require (
 	github.com/pterm/pterm v0.12.84
 	github.com/rivo/tview v0.42.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 	mvdan.cc/sh/v3 v3.15.0
 )
 
@@ -33,8 +33,8 @@ require (
 	charm.land/lipgloss/v2 v2.1.1 // indirect
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
 	github.com/0magnet/bottle v0.0.1-0.20261204170620-754a3da38e36 // indirect
-	github.com/0magnet/img2txt-go v0.0.1-0.20261125222217-cb06518f5b4d // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 // indirect
+	github.com/0magnet/img2txt-go v0.0.1-0.20261209190716-9fb33547bf7e // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261209190817-762628519ad4 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
@@ -57,11 +57,11 @@ require (
 	github.com/itchyny/gojq v0.12.20 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
-	github.com/lithammer/fuzzysearch v1.1.8 // indirect
+	github.com/lithammer/fuzzysearch v1.1.9 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-runewidth v0.0.31 // indirect
+	github.com/mattn/go-runewidth v0.0.32 // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
@@ -70,8 +70,8 @@ require (
 	github.com/xo/terminfo v1.3.1 // indirect
 	github.com/yuin/goldmark v1.8.7 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
-	golang.org/x/image v0.48.0 // indirect
+	golang.org/x/image v0.49.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
