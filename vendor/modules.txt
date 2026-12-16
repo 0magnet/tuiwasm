@@ -25,11 +25,11 @@ github.com/0magnet/bottle/proc
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261216013104-5f5da2e5cdf4
+# github.com/0magnet/desk v0.0.3-0.20261216161838-91580d24a964
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
-# github.com/0magnet/desk/panes v0.0.1-0.20261216013104-5f5da2e5cdf4
+# github.com/0magnet/desk/panes v0.0.1-0.20261216161519-c0175d4390a0
 ## explicit; go 1.27.0
 github.com/0magnet/desk/panes/files
 github.com/0magnet/desk/panes/hostauth
@@ -57,7 +57,7 @@ github.com/0magnet/proxima5/internal/views
 # github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
 ## explicit; go 1.25.0
 github.com/0magnet/proxima5/v2
-# github.com/0magnet/termanim v0.0.1-0.20261216013521-ee8e16dcaa94
+# github.com/0magnet/termanim v0.0.1-0.20261216161926-ed642b3adc0b
 ## explicit; go 1.26.0
 github.com/0magnet/termanim/aquarium
 github.com/0magnet/termanim/atom
@@ -102,14 +102,14 @@ github.com/0magnet/toilet-go/canvas
 github.com/0magnet/toilet-go/figlet
 github.com/0magnet/toilet-go/fonts
 github.com/0magnet/toilet-go/toilet
-# github.com/0magnet/websh v0.0.1-0.20261216012648-66368c7fc3bf
+# github.com/0magnet/websh v0.0.1-0.20261216161147-24ac7646353f
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
 github.com/0magnet/websh/shell/sed
 github.com/0magnet/websh/web
 github.com/0magnet/websh/widget
-# github.com/0magnet/winbox-go v0.0.1-0.20261216012342-f688cfcae4d1
+# github.com/0magnet/winbox-go v0.0.1-0.20261216160759-cd941b4263a3
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
 github.com/0magnet/winbox-go/wm
@@ -143,7 +143,7 @@ github.com/charmbracelet/colorprofile
 # github.com/charmbracelet/lipgloss v1.1.1
 ## explicit; go 1.18
 github.com/charmbracelet/lipgloss
-# github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94
+# github.com/charmbracelet/ultraviolet v0.0.0-20261216112014-4a8c41abade1
 ## explicit; go 1.26.0
 github.com/charmbracelet/ultraviolet
 # github.com/charmbracelet/x/ansi v0.12.1
@@ -251,7 +251,7 @@ github.com/ivanpirog/coloredcobra
 ## explicit; go 1.18
 github.com/jedib0t/go-pretty/v6/table
 github.com/jedib0t/go-pretty/v6/text
-# github.com/lithammer/fuzzysearch v1.1.9
+# github.com/lithammer/fuzzysearch v1.1.10
 ## explicit; go 1.26.0
 github.com/lithammer/fuzzysearch/fuzzy
 # github.com/lucasb-eyer/go-colorful v1.4.1
@@ -295,7 +295,7 @@ github.com/u-root/u-root/pkg/ls
 # github.com/xo/terminfo v1.3.1
 ## explicit; go 1.25
 github.com/xo/terminfo
-# github.com/yuin/goldmark v1.8.7
+# github.com/yuin/goldmark v1.8.8
 ## explicit; go 1.22
 github.com/yuin/goldmark
 github.com/yuin/goldmark/ast
