@@ -4,21 +4,21 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261223123332-ec58d3c9d743
-	github.com/0magnet/desk/panes v0.0.1-0.20261223123332-ec58d3c9d743
+	github.com/0magnet/desk v0.0.3-0.20261224124752-d429af603014
+	github.com/0magnet/desk/panes v0.0.1-0.20261224124752-d429af603014
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261223123756-89fbeecfad17
+	github.com/0magnet/termanim v0.0.1-0.20261224125204-8326444a1880
 	github.com/0magnet/toilet-go v0.0.0-20261209190811-48c169291d6a
-	github.com/0magnet/websh v0.0.1-0.20261223123110-64c73cbb312a
+	github.com/0magnet/websh v0.0.1-0.20261224124238-ac06ddb5dada
 	github.com/0magnet/xterm-go v0.0.1-0.20261222043803-6fa4fe1f35f3
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
 	github.com/gdamore/tcell/v3 v3.6.0
 	github.com/guptarohit/asciigraph v0.10.0
-	github.com/jedib0t/go-pretty/v6 v6.9.6
+	github.com/jedib0t/go-pretty/v6 v6.10.0
 	github.com/pterm/pterm v0.12.85
 	github.com/rivo/tview v0.42.0
 	github.com/spf13/cobra v1.10.2
@@ -34,7 +34,8 @@ require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
 	github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770 // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261209190716-9fb33547bf7e // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261223123002-b48d9e8e1d80 // indirect
+	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261224123945-d304e6cfedd3 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
@@ -49,7 +50,7 @@ require (
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/containerd/console v1.0.5 // indirect
-	github.com/dlclark/regexp2/v2 v2.16.0 // indirect
+	github.com/dlclark/regexp2/v2 v2.16.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/gdamore/encoding v1.0.1 // indirect
@@ -66,7 +67,6 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
-	github.com/u-root/u-root v0.16.1-0.20261202061034-b65ce18830e6 // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
 	github.com/yuin/goldmark v1.8.8 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
