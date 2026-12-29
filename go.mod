@@ -12,7 +12,7 @@ require (
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
 	github.com/0magnet/termanim v0.0.1-0.20261228144842-2e285e9e5595
 	github.com/0magnet/toilet-go v0.0.0-20261209190811-48c169291d6a
-	github.com/0magnet/websh v0.0.1-0.20261228143718-e8b47a23b5c3
+	github.com/0magnet/websh v0.0.1-0.20261228144129-e4183c19a239
 	github.com/0magnet/xterm-go v0.0.1-0.20261227102636-f2e36c7e4839
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
