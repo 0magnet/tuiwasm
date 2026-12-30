@@ -6,7 +6,7 @@ require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
 	github.com/0magnet/desk v0.0.3-0.20261230131222-163f7a9e9dad
 	github.com/0magnet/desk/panes v0.0.1-0.20261230130739-307e923e41d9
-	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
+	github.com/0magnet/glamour v1.0.1-0.20261230211803-2592dc82c66b
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
@@ -36,9 +36,10 @@ require (
 	github.com/0magnet/img2txt-go v0.0.1-0.20261209190716-9fb33547bf7e // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
 	github.com/0magnet/winbox-go v0.0.1-0.20261230125948-e2ba8362cf32 // indirect
-	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
+	github.com/alecthomas/chroma/v3 v3.0.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
+	github.com/bits-and-blooms/bitset v1.30.1 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4 // indirect
 	github.com/charmbracelet/x/ansi v0.12.4 // indirect
@@ -67,10 +68,13 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
+	github.com/srwiley/oksvg v0.0.0-20221011165216-be6e8873101c // indirect
+	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
 	github.com/xo/terminfo v1.7.0 // indirect
 	github.com/yuin/goldmark v1.8.8 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
 	golang.org/x/image v0.49.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
