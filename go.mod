@@ -4,15 +4,15 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261229135815-d8d564e41350
-	github.com/0magnet/desk/panes v0.0.1-0.20261229135448-557718191f74
+	github.com/0magnet/desk v0.0.3-0.20261230131222-163f7a9e9dad
+	github.com/0magnet/desk/panes v0.0.1-0.20261230130739-307e923e41d9
 	github.com/0magnet/glamour v1.0.1-0.20261004193946-db176df590f5
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261229140228-815eb5b37170
+	github.com/0magnet/termanim v0.0.1-0.20261230131254-981309f99954
 	github.com/0magnet/toilet-go v0.0.0-20261209190811-48c169291d6a
-	github.com/0magnet/websh v0.0.1-0.20261229134735-3a0ecc43f824
+	github.com/0magnet/websh v0.0.1-0.20261230130233-03b1c38d545b
 	github.com/0magnet/xterm-go v0.0.1-0.20261227102636-f2e36c7e4839
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
@@ -35,7 +35,7 @@ require (
 	github.com/0magnet/bottle v0.0.1-0.20261227191616-cd497bcd4e7d // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261209190716-9fb33547bf7e // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261229134504-47874856f67e // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261230125948-e2ba8362cf32 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
@@ -67,7 +67,7 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
-	github.com/xo/terminfo v1.4.0 // indirect
+	github.com/xo/terminfo v1.7.0 // indirect
 	github.com/yuin/goldmark v1.8.8 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
 	golang.org/x/image v0.49.0 // indirect
