@@ -284,6 +284,11 @@ func (l *LexerState) Iterator() iter.Seq[Token] { // nolint: gocognit
 	}
 }
 
+// MatchTimeout bounds each attempt to match a rule.
+//
+// It is read when a lexer is first used, so set it before then.
+var MatchTimeout = 2 * time.Second
+
 // RegexLexer is the default lexer implementation used in Chroma.
 type RegexLexer struct {
 	registry *LexerRegistry // The LexerRegistry this Lexer is associated with, if any.
@@ -357,7 +362,7 @@ func (r *RegexLexer) maybeCompile() (err error) {
 				if err != nil {
 					return fmt.Errorf("failed to compile rule %s.%d: %s", state, i, err)
 				}
-				rule.Regexp.MatchTimeout = time.Millisecond * 250
+				rule.Regexp.MatchTimeout = MatchTimeout
 			}
 		}
 	}
@@ -503,11 +508,12 @@ func matchRules(text []rune, pos int, rules []*CompiledRule) (int, *CompiledRule
 			return 0, nil, nil, nil, fmt.Errorf("matching %q: %w", rule.Pattern, err)
 		}
 		if match != nil && match.RuneIndex == pos {
-			groups := []string{}
-			namedGroups := make(map[string]string)
-			for _, g := range match.Groups() {
-				namedGroups[g.Name] = g.String()
-				groups = append(groups, g.String())
+			matchGroups := match.Groups()
+			groups := make([]string, len(matchGroups))
+			namedGroups := make(map[string]string, len(matchGroups))
+			for i, g := range matchGroups {
+				groups[i] = g.String()
+				namedGroups[g.Name] = groups[i]
 			}
 			return i, rule, groups, namedGroups, nil
 		}
