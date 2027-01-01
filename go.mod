@@ -4,15 +4,15 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261231133059-931ae7a29e4a
-	github.com/0magnet/desk/panes v0.0.1-0.20261231132645-f9bae4ea6a34
+	github.com/0magnet/desk v0.0.3-0.20270101135841-ba6763863415
+	github.com/0magnet/desk/panes v0.0.1-0.20270101135841-ba6763863415
 	github.com/0magnet/glamour v1.0.1-0.20261230211803-2592dc82c66b
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20261231133210-0aed4c8bd2e3
+	github.com/0magnet/termanim v0.0.1-0.20270101140306-311af4108b7e
 	github.com/0magnet/toilet-go v0.0.0-20261209190811-48c169291d6a
-	github.com/0magnet/websh v0.0.1-0.20261231132118-d228a4025d5d
+	github.com/0magnet/websh v0.0.1-0.20270101135317-a06eea833150
 	github.com/0magnet/xterm-go v0.0.1-0.20261227102636-f2e36c7e4839
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
@@ -35,7 +35,7 @@ require (
 	github.com/0magnet/bottle v0.0.1-0.20261227191616-cd497bcd4e7d // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261209190716-9fb33547bf7e // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261231131847-97121b0330b3 // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20270101134959-5acf23f85849 // indirect
 	github.com/alecthomas/chroma/v3 v3.1.1 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
@@ -56,7 +56,7 @@ require (
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/gdamore/encoding v1.0.1 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
-	github.com/itchyny/gojq v0.12.21 // indirect
+	github.com/itchyny/gojq v0.12.22 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/lithammer/fuzzysearch v1.1.10 // indirect
