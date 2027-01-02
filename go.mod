@@ -4,15 +4,15 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20270101135841-ba6763863415
-	github.com/0magnet/desk/panes v0.0.1-0.20270101135841-ba6763863415
+	github.com/0magnet/desk v0.0.3-0.20270102123700-5ab692b74b15
+	github.com/0magnet/desk/panes v0.0.1-0.20270102123343-cd7d7abd26a4
 	github.com/0magnet/glamour v1.0.1-0.20261230211803-2592dc82c66b
 	github.com/0magnet/lolcat-go v0.0.1-0.20261125222059-e56e4561ced3
 	github.com/0magnet/proxima5 v0.0.0-20261203212554-35f614405355
 	github.com/0magnet/proxima5/v2 v2.0.0-20260902091202-e45c029b343b
-	github.com/0magnet/termanim v0.0.1-0.20270101140306-311af4108b7e
+	github.com/0magnet/termanim v0.0.1-0.20270102123957-63b352d26d49
 	github.com/0magnet/toilet-go v0.0.0-20261209190811-48c169291d6a
-	github.com/0magnet/websh v0.0.1-0.20270101135317-a06eea833150
+	github.com/0magnet/websh v0.0.1-0.20270102123007-6a137b192512
 	github.com/0magnet/xterm-go v0.0.1-0.20261227102636-f2e36c7e4839
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gdamore/tcell/v2 v2.13.10
@@ -35,13 +35,13 @@ require (
 	github.com/0magnet/bottle v0.0.1-0.20261227191616-cd497bcd4e7d // indirect
 	github.com/0magnet/img2txt-go v0.0.1-0.20261209190716-9fb33547bf7e // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20270101134959-5acf23f85849 // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20270102122636-bd8099fff42b // indirect
 	github.com/alecthomas/chroma/v3 v3.1.1 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
 	github.com/bits-and-blooms/bitset v1.30.3 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
-	github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4 // indirect
+	github.com/charmbracelet/ultraviolet v0.0.0-20270102062914-c6c7003708e0 // indirect
 	github.com/charmbracelet/x/ansi v0.12.4 // indirect
 	github.com/charmbracelet/x/cellbuf v0.0.15 // indirect
 	github.com/charmbracelet/x/exp/slice v0.1.0 // indirect
@@ -51,7 +51,7 @@ require (
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/containerd/console v1.0.5 // indirect
-	github.com/dlclark/regexp2/v2 v2.19.0 // indirect
+	github.com/dlclark/regexp2/v2 v2.20.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/gdamore/encoding v1.0.1 // indirect
